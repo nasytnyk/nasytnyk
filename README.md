@@ -1,17 +1,6 @@
-LIVE: 🛢 [Oilgas](https://github.com/nasytnyk/oilgas) - oil domain - (MQTT, RabbitMQ, GraphQL, React) -> Azure.
-
-### Hey
-
 🐞 [C# Mistakes Explained](https://github.com/illia-tereshchuk/csharp-mistakes-explained): museum of failures and recoveries.
 
 📜 [Excalidraw Presentations](https://github.com/nasytnyk/excalidraw-presentations): visualising my experience.
-
-
-<!-- 🫠 [C# Leetcode](https://github.com/nasytnyk/csharp-leetcode): not doing, and hope will never need to. -->
-
-
-
-
 
 ### Labs
 
