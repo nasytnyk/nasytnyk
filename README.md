@@ -1,24 +1,6 @@
-🐞 [C# Mistakes Explained](https://github.com/illia-tereshchuk/csharp-mistakes-explained): museum of failures and recoveries.
+🐞 [C# Mistakes Explained](https://github.com/illia-tereshchuk/csharp-mistakes-explained)
 
-📜 [Excalidraw Presentations](https://github.com/nasytnyk/excalidraw-presentations): visualising my experience.
-
-### Labs
-
-| Tool | Usage |
-|-|-|
-| [Polly](https://github.com/illia-tereshchuk/aspnetcore-polly-lab) | Covering fragile endpoing from DDoS |
-| [MQTT](https://github.com/illia-tereshchuk/aspnetcore-mqtt-hardware) | IoT at its simplest: listening to sensors | 
-| [gRPC](https://github.com/illia-tereshchuk/aspnetcore-grpc-trading) | Microservice streaming its data to user | 
-| [OData](https://github.com/illia-tereshchuk/aspnetcore-odata-chinook) | Query just in URL instead of REST API | 
-| [Hangfire](https://github.com/illia-tereshchuk/aspnetcore-hangfire-to-go) | Scheduling background job properly | 
-
-### Notes
-
-| Tool | Usage |
-|-|-|
-| [Docker](https://github.com/illia-tereshchuk/dotnet-docker-notes) | Basics, compose, .NET API + PostrgeSQL |
-| [RabbitMQ](https://github.com/illia-tereshchuk/dotnet-rabbitmq-notes) | Each side of messaging explained separately |
-| [GitHub Actions + Azure](https://github.com/illia-tereshchuk/dotnet-cicd-azure-notes) | CI/CD of .NET API to Azure App Services |
+📜 [Excalidraw Presentations](https://github.com/nasytnyk/excalidraw-presentations)
 
 ### А шо
 
