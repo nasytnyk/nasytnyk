@@ -1,10 +1,6 @@
 🌲 [Mission 14](https://nasytnyk.github.io/mission-14/)
 
-🐞 [C# Mistakes Explained](https://github.com/illia-tereshchuk/csharp-mistakes-explained)
-
-📜 [Excalidraw Presentations](https://github.com/nasytnyk/excalidraw-presentations)
-
-🎱 [Бидлоклодер](https://github.com/nasytnyk/bydloclauder) 
+🐞 [C# Mistakes Explained](https://github.com/illia-tereshchuk/csharp-mistakes-explained) | 📜 [Excalidraw Presentations](https://github.com/nasytnyk/excalidraw-presentations) | 🎱 [Бидлоклодер](https://github.com/nasytnyk/bydloclauder) 
 
 <!-- [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/nasytnyk) -->
 
